@@ -1,6 +1,6 @@
 # Windows 10 Diagnostics & Endpoint Optimization
 
-A lightweight PowerShell script (NameyourownFile.ps1`) designed to automate `DRIVER_POWER_STATE_FAILURE` (BugCheck `0x9F`) triage, clear system pagefiles, optimize CPU power states, and resolve network bottlenecks on Windows 10 endpoints.
+A lightweight PowerShell script (NameyourownFile.ps1`) designed to automate `DRIVER_POWER_STATE_FAILURE` (BugCheck `0x9F`) triage, clear system pagefiles, optimize CPU power states, and resolve network bottlenecks on Windows 10 endpoints. See 👁 https://github.com/curtis9662/PurpleTeaming/blob/main/Endpoint_Sanity.ps1
 
 ## What the Script Does
 
